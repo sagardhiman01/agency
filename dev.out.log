@@ -1,0 +1,18 @@
+
+> dev
+> concurrently -n client,server -c cyan,magenta "npm run dev --workspace client" "npm run dev --workspace server"
+
+[server] 
+[server] > mac-server@1.0.0 dev
+[server] > node --watch index.js
+[server] 
+[client] 
+[client] > mac-client@1.0.0 dev
+[client] > vite
+[client] 
+[client] 
+[client]   [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m601[22m[2m[0m ms[22m
+[client] 
+[client]   [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+[client] [2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+[server] MAC server listening on http://localhost:5000

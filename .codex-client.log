@@ -1,0 +1,76 @@
+
+> mac-client@1.0.0 dev
+> vite
+
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m5262[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+[2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+[2m2:25:38 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m2:25:38 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m2:35:20 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m2:35:20 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m2:38:31 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m2:49:01 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m2:49:01 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m2:49:03 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Layout.jsx[22m
+[2m2:49:09 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m6:55:55 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/HomePage.jsx[22m
+[2m6:55:55 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/HomePage.jsx[22m
+[2m6:56:19 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m6:56:56 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m7:02:48 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/HomePage.jsx[22m
+[2m7:02:48 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/HomePage.jsx[22m
+[2m7:03:23 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m7:04:05 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m7:04:17 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m7:09:37 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/HomePage.jsx[22m
+[2m7:09:37 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/HomePage.jsx[22m
+[2m7:10:02 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m7:14:14 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Layout.jsx, /src/pages/ProjectsPage.jsx, /src/pages/AboutPage.jsx, /src/pages/ContactPage.jsx, /src/pages/ServicesPage.jsx, /src/pages/HomePage.jsx, /src/pages/ExperiencePage.jsx[22m
+[2m7:14:14 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Layout.jsx, /src/pages/ProjectsPage.jsx, /src/pages/AboutPage.jsx, /src/pages/ContactPage.jsx, /src/pages/ServicesPage.jsx, /src/pages/HomePage.jsx, /src/pages/ExperiencePage.jsx[22m
+[2m7:14:34 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/HomePage.jsx[22m
+[2m7:15:16 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m8:41:31 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Layout.jsx, /src/pages/ProjectsPage.jsx, /src/pages/AboutPage.jsx, /src/pages/ContactPage.jsx, /src/pages/ServicesPage.jsx, /src/pages/HomePage.jsx, /src/pages/ExperiencePage.jsx[22m
+[2m8:41:31 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Layout.jsx, /src/pages/ProjectsPage.jsx, /src/pages/AboutPage.jsx, /src/pages/ContactPage.jsx, /src/pages/ServicesPage.jsx, /src/pages/HomePage.jsx, /src/pages/ExperiencePage.jsx[22m
+[2m8:52:05 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Layout.jsx, /src/pages/ProjectsPage.jsx, /src/pages/AboutPage.jsx, /src/pages/ContactPage.jsx, /src/pages/ServicesPage.jsx, /src/pages/HomePage.jsx, /src/pages/ExperiencePage.jsx[22m
+[2m8:52:05 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Layout.jsx, /src/pages/ProjectsPage.jsx, /src/pages/AboutPage.jsx, /src/pages/ContactPage.jsx, /src/pages/ServicesPage.jsx, /src/pages/HomePage.jsx, /src/pages/ExperiencePage.jsx[22m
+[2m8:52:20 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/HomePage.jsx[22m
+[2m8:53:29 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m8:53:29 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m8:58:29 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Layout.jsx, /src/pages/ProjectsPage.jsx, /src/pages/AboutPage.jsx, /src/pages/ContactPage.jsx, /src/pages/ServicesPage.jsx, /src/pages/HomePage.jsx, /src/pages/ExperiencePage.jsx[22m
+[2m8:58:29 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Layout.jsx, /src/pages/ProjectsPage.jsx, /src/pages/AboutPage.jsx, /src/pages/ContactPage.jsx, /src/pages/ServicesPage.jsx, /src/pages/HomePage.jsx, /src/pages/ExperiencePage.jsx[22m
+[2m8:58:33 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/HomePage.jsx[22m
+[2m8:58:36 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m9:03:53 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Layout.jsx, /src/pages/ProjectsPage.jsx, /src/pages/AboutPage.jsx, /src/pages/ContactPage.jsx, /src/pages/ServicesPage.jsx, /src/pages/HomePage.jsx, /src/pages/ExperiencePage.jsx[22m
+[2m9:03:54 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Layout.jsx, /src/pages/ProjectsPage.jsx, /src/pages/AboutPage.jsx, /src/pages/ContactPage.jsx, /src/pages/ServicesPage.jsx, /src/pages/HomePage.jsx, /src/pages/ExperiencePage.jsx[22m
+[2m9:04:04 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m9:14:35 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Layout.jsx, /src/pages/ProjectsPage.jsx, /src/pages/AboutPage.jsx, /src/pages/ContactPage.jsx, /src/pages/ServicesPage.jsx, /src/pages/HomePage.jsx, /src/pages/ExperiencePage.jsx[22m
+[2m9:14:35 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Layout.jsx, /src/pages/ProjectsPage.jsx, /src/pages/AboutPage.jsx, /src/pages/ContactPage.jsx, /src/pages/ServicesPage.jsx, /src/pages/HomePage.jsx, /src/pages/ExperiencePage.jsx[22m
+[2m9:20:29 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Layout.jsx, /src/pages/ProjectsPage.jsx, /src/pages/AboutPage.jsx, /src/pages/ContactPage.jsx, /src/pages/ServicesPage.jsx, /src/pages/HomePage.jsx, /src/pages/ExperiencePage.jsx[22m
+[2m9:20:29 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Layout.jsx, /src/pages/ProjectsPage.jsx, /src/pages/AboutPage.jsx, /src/pages/ContactPage.jsx, /src/pages/ServicesPage.jsx, /src/pages/HomePage.jsx, /src/pages/ExperiencePage.jsx[22m
+[2m9:21:06 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/HomePage.jsx[22m
+[2m9:22:04 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m9:23:22 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m9:28:23 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/HomePage.jsx[22m
+[2m9:28:23 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/HomePage.jsx[22m
+[2m9:28:54 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m9:29:12 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m9:29:12 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m9:41:07 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Layout.jsx[22m
+[2m9:41:07 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Layout.jsx[22m
+[2m10:15:58 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Layout.jsx[22m
+[2m10:15:58 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Layout.jsx[22m
+[2m10:32:52 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/HomePage.jsx[22m
+[2m10:32:52 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/HomePage.jsx[22m
+[2m10:32:54 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/ContactPage.jsx[22m
+[2m10:33:16 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Layout.jsx[22m
+[2m10:33:47 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m10:38:40 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/ContactPage.jsx[22m
+[2m10:38:40 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/ContactPage.jsx[22m
+[2m10:38:40 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/HomePage.jsx[22m
+[2m10:38:40 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/ContactPage.jsx[22m
+[2m10:40:07 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Layout.jsx[22m
+[2m10:40:08 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Layout.jsx[22m
